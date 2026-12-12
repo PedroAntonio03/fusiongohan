@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fusion Gohan Experience · Cardápio e pedidos</title>
+<meta name="description" content="Cardápio do Fusion Gohan Experience, culinária japonesa em Ribeirão Preto. Monte seu pedido e finalize pelo WhatsApp. Delivery e retirada, das 17h30 às 22h.">
+<meta name="theme-color" content="#0E0C0A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fusion Gohan Experience · Cardápio">
+<meta property="og:description" content="Monte seu pedido e finalize pelo WhatsApp. Delivery e retirada em Ribeirão Preto.">
+<meta property="og:image" content="https://pedroantonio03.github.io/fusiongohan/preview.jpg">
+<meta property="og:url" content="https://pedroantonio03.github.io/fusiongohan/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0E0C0A;--bg2:#17130F;--bg3:#211B15;--line:rgba(194,154,98,.26);--ac:#C29A62;--ac2:#E0C394;--ink:#F1E7DA;--mut:#AD9F8F;--mut2:#7F7367;--ok:#8FB98B;--err:#E08A73}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Jost,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+:focus-visible{outline:2px solid var(--ac2);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(14,12,10,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .bar{display:flex;align-items:center;gap:14px;height:60px}
+.wm{display:inline-flex;flex-direction:column;line-height:1;text-decoration:none}
+.wm b{font:500 9px "Cormorant Garamond",serif;letter-spacing:.42em;color:var(--ac2);margin-bottom:-4px}
+.wm i{font:30px "Pinyon Script",cursive;color:#D3AE72;font-style:normal;padding:0 4px}
+.wm small{font:500 7.5px "Cormorant Garamond",serif;letter-spacing:.5em;color:var(--ac2);align-self:flex-end;margin-top:-6px}
+.search{flex:1;max-width:340px;margin-left:auto;position:relative}
+.search input{width:100%;height:40px;border-radius:20px;border:1px solid var(--line);background:var(--bg2);padding:0 14px 0 38px;font-size:16px}
+.search svg{position:absolute;left:13px;top:12px;width:16px;height:16px;stroke:var(--mut);fill:none;stroke-width:2}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:0 0 12px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;text-decoration:none;font-size:14px;padding:7px 15px;border-radius:20px;border:1px solid var(--line);color:var(--mut);white-space:nowrap}
+.chips a.on{background:var(--ac);border-color:var(--ac);color:#1A120B;font-weight:500}
+@media(max-width:560px){.search{display:none}.top .bar{justify-content:center}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <div class="bar">
+      <a class="wm" href="#inicio" aria-label="Fusion Gohan Experience, voltar ao início"><b>FUSION</b><i>gohan</i><small>experience</small></a>
+      <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Buscar prato ou ingrediente" aria-label="Buscar no cardápio"></label>
+    </div>
+    <nav class="chips" id="chips" aria-label="Categorias"></nav>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;min-height:min(56vh,520px);display:flex;align-items:flex-end;background:linear-gradient(180deg,rgba(14,12,10,.2) 0%,rgba(14,12,10,.35) 45%,rgba(14,12,10,1) 100%),url(p/hero.jpg) center 40%/cover}
+.hero .wrap{width:100%;padding-bottom:34px}
+.hero h1{font-size:clamp(44px,8vw,76px);font-style:italic;font-weight:400}
+.hero p{margin:10px 0 18px;color:#D8CABA;max-width:560px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;color:var(--mut)}
+.facts span{display:flex;gap:7px;align-items:center}
+.facts span:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ac)}
+</style>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <h1>Cardápio</h1>
+    <p>Escolha seus pratos, monte o carrinho e envie o pedido pronto pelo WhatsApp.</p>
+    <div class="facts"><span>Aberto das 17h30 às 22h</span><span>Delivery e retirada</span><span>Rua João Penteado, 1603 · Jardim São Luiz · Ribeirão Preto</span></div>
+  </div>
+</section>
+
+<style>
+main{padding-bottom:120px}
+.sec{padding-top:38px}
+.sh{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding-bottom:14px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.sh h2{font-size:clamp(32px,5vw,44px)}
+.sh .k{font-family:"Noto Serif JP","Noto Serif CJK JP",serif;color:var(--ac2);font-size:15px;letter-spacing:.2em}
+.sh p{margin:0 0 0 auto;color:var(--mut);font-style:italic;font-family:"Cormorant Garamond",serif;font-size:19px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.card{display:flex;gap:14px;padding:12px;border-radius:14px;background:var(--bg2);border:1px solid rgba(194,154,98,.13)}
+.card img{width:112px;height:112px;border-radius:10px;object-fit:cover;flex:none;background:var(--bg3)}
+.card .tx{flex:1;display:flex;flex-direction:column}
+.card h3{font-size:21px;font-weight:600}
+.card .d{font-size:14px;color:var(--mut);margin:4px 0 0;line-height:1.45}
+.card .m{font-size:13px;color:var(--mut2);margin-top:2px}
+.card .ft{margin-top:auto;padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pr{font:600 22px "Cormorant Garamond",serif;color:var(--ac2);white-space:nowrap}
+.pr small{font:400 12px Jost,sans-serif;color:var(--mut)}
+.add{height:44px;min-width:44px;padding:0 16px;border-radius:22px;border:1px solid var(--ac);background:transparent;color:var(--ac2);font-weight:500;font-size:15px;cursor:pointer}
+.add:hover{background:rgba(194,154,98,.14)}
+.step{display:flex;align-items:center;border-radius:22px;background:var(--ac);color:#1A120B}
+.step button{width:44px;height:44px;border:0;background:none;color:#1A120B;font-size:22px;cursor:pointer;line-height:1}
+.step span{min-width:22px;text-align:center;font-weight:500}
+.card.combo{flex-direction:column}
+.card.combo img{width:100%;height:190px}
+.card.combo ul{margin:8px 0 0;padding:0;list-style:none;columns:2;column-gap:14px;font-size:13px;color:var(--mut);line-height:1.5}
+.card.combo li{break-inside:avoid}
+@media(max-width:420px){.card img{width:92px;height:92px}.card.combo ul{columns:1}}
+.empty{color:var(--mut);padding:40px 0;text-align:center}
+.card.hl{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac),0 0 34px rgba(194,154,98,.35);animation:pulse 1.2s ease 2}
+@keyframes pulse{50%{box-shadow:0 0 0 4px var(--ac2),0 0 44px rgba(194,154,98,.55)}}
+.toast{position:fixed;left:50%;top:132px;transform:translateX(-50%);z-index:40;background:var(--bg3);border:1px solid var(--ac);color:var(--ink);padding:10px 16px;border-radius:22px;font-size:14px;box-shadow:0 8px 30px rgba(0,0,0,.5);max-width:calc(100% - 32px);text-align:center}
+.toast[hidden]{display:none}
+.more{margin-top:40px;padding:22px;border:1px solid var(--line);border-radius:14px;display:flex;flex-wrap:wrap;gap:12px 28px;color:var(--mut);font-size:14px}
+.more b{color:var(--ink);font-weight:500;display:block}
+</style>
+<main class="wrap" id="menu"></main>
+<div class="toast" id="toast" role="status" hidden></div>
+<footer style="text-align:center;color:var(--mut2);font-size:13px;padding:0 18px 110px">© Fusion Gohan Experience · Ribeirão Preto/SP</footer>
+
+<style>
+.cartbar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:12px 18px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(0deg,rgba(14,12,10,1) 60%,rgba(14,12,10,0));pointer-events:none}
+.cartbar button{pointer-events:auto;width:100%;max-width:560px;margin:0 auto;display:flex;align-items:center;gap:12px;height:56px;padding:0 20px;border:0;border-radius:28px;background:var(--ac);color:#1A120B;font-size:16px;font-weight:500;cursor:pointer;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.cartbar .n{background:#1A120B;color:var(--ac2);border-radius:14px;min-width:28px;height:28px;display:grid;place-items:center;font-size:14px}
+.cartbar .t{margin-left:auto;font:600 21px "Cormorant Garamond",serif}
+.cartbar[hidden]{display:none}
+</style>
+<div class="cartbar" id="cartbar" hidden><button id="openCart" type="button"><span class="n" id="cbN">0</span><span>Ver carrinho</span><span class="t" id="cbT">R$ 0,00</span></button></div>
+
+<style>
+.sheet{position:fixed;inset:0;z-index:50;display:none}
+.sheet.open{display:block}
+.sheet .bk{position:absolute;inset:0;background:rgba(0,0,0,.6)}
+.panel{position:absolute;right:0;top:0;bottom:0;width:min(100%,520px);background:var(--bg);border-left:1px solid var(--line);display:flex;flex-direction:column}
+.ph{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--line)}
+.ph h2{font-size:30px}
+.x{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;font-size:22px;cursor:pointer}
+.pb{flex:1;overflow-y:auto;padding:8px 20px 20px}
+.line{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(194,154,98,.13)}
+.line img{width:56px;height:56px;border-radius:8px;object-fit:cover}
+.line .nm{flex:1;font-size:15px;line-height:1.3}
+.line .nm small{display:block;color:var(--mut);font-size:13px}
+.line .step{transform:scale(.86);transform-origin:right center}
+.sum{display:flex;justify-content:space-between;padding:14px 0 4px;font-size:15px;color:var(--mut)}
+.sum.big{color:var(--ink);font:600 26px "Cormorant Garamond",serif;padding-top:6px}
+.note{font-size:13px;color:var(--mut2);margin:0 0 4px}
+fieldset{border:0;margin:22px 0 0;padding:0}
+legend{font:500 20px "Cormorant Garamond",serif;color:var(--ac2);margin-bottom:10px;padding:0}
+.seg{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0;inset:0}
+.seg span{display:flex;align-items:center;justify-content:center;min-height:46px;padding:6px 10px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);font-size:15px;text-align:center;cursor:pointer}
+.seg input:checked+span{background:var(--ac);border-color:var(--ac);color:#1A120B;font-weight:500}
+.seg input:focus-visible+span{outline:2px solid var(--ac2);outline-offset:2px}
+.f{display:block;margin-top:10px}
+.f span{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}
+.f input,.f textarea{width:100%;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);padding:10px 12px;font-size:16px}
+.f textarea{min-height:72px;resize:vertical}
+.two{display:grid;grid-template-columns:2fr 1fr;gap:10px}
+.chk{display:flex;flex-wrap:wrap;gap:8px}
+.chk label{display:flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border-radius:20px;border:1px solid var(--line);font-size:14px;cursor:pointer}
+.chk input{accent-color:var(--ac);width:18px;height:18px}
+.pf{padding:14px 20px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.go{display:flex;align-items:center;justify-content:center;gap:10px;height:56px;border-radius:28px;background:#25D366;color:#0B2414;font-weight:500;font-size:16px;text-decoration:none}
+.go.off{background:var(--bg3);color:var(--mut2)}
+.go svg{width:22px;height:22px;fill:currentColor}
+.err{color:var(--err);font-size:14px;margin:0 0 10px;display:none}
+.err.show{display:block}
+.hint{font-size:12.5px;color:var(--mut2);text-align:center;margin:8px 0 0}
+.clear{background:none;border:0;color:var(--mut);text-decoration:underline;font-size:14px;cursor:pointer;padding:10px 0}
+</style>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+  <div class="bk" data-close></div>
+  <div class="panel">
+    <div class="ph"><h2 id="cartTitle">Seu pedido</h2><button class="x" type="button" data-close aria-label="Fechar carrinho">×</button></div>
+    <div class="pb">
+      <div id="lines"></div>
+      <div class="sum"><span>Subtotal</span><span id="sub">R$ 0,00</span></div>
+      <p class="note" id="feeNote">Taxa de entrega confirmada pelo restaurante no WhatsApp.</p>
+      <div class="sum big"><span>Total</span><span id="tot">R$ 0,00</span></div>
+      <button class="clear" type="button" id="clear">Esvaziar carrinho</button>
+
+      <form id="form" novalidate>
+        <fieldset><legend>Como prefere receber?</legend>
+          <div class="seg">
+            <label><input type="radio" name="mode" value="Entrega" checked><span>Entrega</span></label>
+            <label><input type="radio" name="mode" value="Retirada"><span>Retirada no balcão</span></label>
+          </div>
+          <div id="addr">
+            <div class="two"><label class="f"><span>Rua</span><input id="rua" autocomplete="address-line1"></label><label class="f"><span>Número</span><input id="num" inputmode="numeric"></label></div>
+            <div class="two"><label class="f"><span>Bairro</span><input id="bairro"></label><label class="f"><span>Complemento</span><input id="comp"></label></div>
+            <label class="f"><span>Ponto de referência (opcional)</span><input id="ref"></label>
+          </div>
+        </fieldset>
+        <fieldset><legend>Forma de pagamento</legend>
+          <div class="seg">
+            <label><input type="radio" name="pay" value="PIX" checked><span>PIX</span></label>
+            <label><input type="radio" name="pay" value="Cartão de crédito"><span>Crédito</span></label>
+            <label><input type="radio" name="pay" value="Cartão de débito"><span>Débito</span></label>
+            <label><input type="radio" name="pay" value="Dinheiro"><span>Dinheiro</span></label>
+          </div>
+          <label class="f" id="trocoBox" hidden><span>Troco para quanto? (opcional)</span><input id="troco" inputmode="decimal" placeholder="Ex.: 200"></label>
+        </fieldset>
+        <fieldset><legend>Cortesias</legend>
+          <div class="chk" id="cort"></div>
+        </fieldset>
+        <fieldset><legend>Seus dados</legend>
+          <label class="f"><span>Nome</span><input id="nome" autocomplete="name"></label>
+          <label class="f"><span>Observações (opcional)</span><textarea id="obs" placeholder="Ex.: sem cebolinha no temaki"></textarea></label>
+        </fieldset>
+      </form>
+    </div>
+    <div class="pf">
+      <p class="err" id="err" role="alert"></p>
+      <a class="go" id="go" href="#" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg><span id="goTxt">Finalizar no WhatsApp</span></a>
+      <p class="hint">Abre o WhatsApp do Gohan com o pedido escrito. Você só precisa tocar em enviar.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+{
+const DATA = {"cats":[{"id":"combinados","t":"Combinados","k":"盛り合わせ","tag":"Seleções da casa para compartilhar"},{"id":"sashimis","t":"Sashimis","k":"刺身","tag":"Cortes de salmão, tilápia e lula com finalizações autorais"},{"id":"sushis","t":"Sushis","k":"寿司","tag":"Hossomakis, jyos, niguiris e uramakis"},{"id":"temakis","t":"Temakis","k":"手巻き","tag":"Clássicos e versões empanadas"},{"id":"porcoes","t":"Porções","k":"一品料理","tag":"Entradas, ceviches, tartar e hot rolls"},{"id":"lowcarb","t":"Low Carb","k":"低糖質","tag":"Opções leves, sem abrir mão do sabor"},{"id":"veganos","t":"Veganos","k":"菜食","tag":"Opções 100% vegetais"}],"items":[{"c":"combinados","n":"Combinado Degustação","p":109.0,"img":"p/0.jpg","comp":["2 niguiris maçaricados com alho negro e azeite trufado","2 uramakis camarão com molho tonkatsu","2 jyos brie brulée com figo","2 jyos presunto de parma com melão","2 jyos camarão com abacaxi caramelizado","2 jyos gorgonzola com nozes ao mel"]},{"c":"combinados","n":"Combinado Tropical","p":123.0,"img":"p/1.jpg","comp":["2 niguiris à pantaneira","2 niguiris com raspas de limão siciliano","2 uramakis guacamole","2 uramakis bacalhau","2 uramakis lula lemon","2 jyos tangerine com pimenta rosa","2 jyos camarão com abacaxi caramelizado","2 jyos manga com maracujá e hortelã","2 jyos salmão com lichia"]},{"c":"combinados","n":"Combinado 14 peças","p":77.0,"img":"p/2.jpg","comp":["2 sashimis salmão","2 niguiris salmão","2 uramakis philadelphia","2 jyos salmão cream cheese","2 hossomakis salmão","4 hot rolls philadelphia"]},{"c":"combinados","n":"Combinado 20 peças","p":115.0,"img":"p/3.jpg","comp":["4 sashimis salmão","2 niguiris salmão maçaricados","2 uramakis couve crispy","2 uramakis doritos","2 jyos salmão cream cheese","2 jyos maracujá","2 hossomakis salmão","4 hot rolls philadelphia"]},{"c":"combinados","n":"Combinado 30 peças","p":165.0,"img":"p/4.jpg","comp":["6 sashimis salmão","2 niguiris à pantaneira","2 niguiris salmão","2 uramakis alho-poró crispy","2 uramakis philadelphia","2 uramakis bacalhau","2 jyos geleia de pimenta","2 jyos gengibre ao mel","2 jyos salmão cream cheese","2 hossomakis salmão","6 hot rolls philadelphia"]},{"c":"combinados","n":"Combinado 30 peças sem Cream Cheese","p":179.0,"img":"p/5.jpg","comp":["6 sashimis salmão","2 niguiris salmão","2 niguiris salmão maçaricados","2 uramakis lula lemon","2 uramakis bacalhau","2 uramakis salmão","2 uramakis couve crispy","2 hossomakis salmão","2 jyos salmão","2 jyos camarão","2 jyos gengibre ao mel","4 hot rolls philadelphia"]},{"c":"combinados","n":"Combinado 48 peças","p":262.0,"img":"p/6.jpg","comp":["8 sashimis salmão","4 niguiris salmão","4 niguiris salmão maçaricados","4 uramakis philadelphia","4 uramakis bacalhau","4 uramakis alho-poró crispy","4 uramakis shimeji","4 jyos camarão","4 jyos geleia de maracujá","8 hot rolls philadelphia"]},{"c":"combinados","n":"Combinado 50 peças sem Cream Cheese","p":296.0,"img":"p/7.jpg","comp":["12 sashimis salmão","8 niguiris salmão","14 uramakis salmão","6 hossomakis salmão","10 jyos salmão"]},{"c":"combinados","n":"Combinado 60 peças","p":372.0,"img":"p/8.jpg","comp":["8 sashimis salmão","6 sashimis tilápia com limão","4 niguiris salmão à pantaneira","4 niguiris salmão","4 uramakis geleia de damasco com amêndoas","4 uramakis chutney","4 uramakis couve crispy","4 uramakis philadelphia","4 jyos tangerine","4 jyos gengibre ao mel","4 jyos salmão cream cheese","4 jyos camarão","6 hot rolls philadelphia"]},{"c":"combinados","n":"Combinado 72 peças","p":429.0,"img":"p/9.jpg","comp":["10 sashimis salmão","6 sashimis salmão com geleia de maracujá","4 niguiris salmão","4 niguiris salmão à pantaneira","4 uramakis philadelphia","4 uramakis couve crispy","4 uramakis alho-poró crispy","4 uramakis shimeji","4 uramakis bacalhau","4 jyos salmão com lichia","4 jyos geleia de pimenta","4 jyos gengibre ao mel","4 jyos camarão","4 hossomakis salmão","8 hot rolls philadelphia"]},{"c":"combinados","n":"Combinado 90 peças","p":495.0,"img":"p/10.jpg","comp":["12 sashimis salmão","12 sashimis salmão maçaricados","6 niguiris salmão maçaricados","6 niguiris salmão","6 uramakis philadelphia","6 uramakis bacalhau","6 uramakis alho-poró crispy","6 jyos salmão cream cheese","6 jyos geleia de pimenta","6 jyos camarão","6 hossomakis salmão","12 hot rolls philadelphia"]},{"c":"combinados","n":"Combinado 100 peças","p":605.0,"img":"p/11.jpg","comp":["20 sashimis salmão","5 sashimis salmão maçaricados","5 sashimis à pantaneira","5 niguiris salmão com raspas de limão siciliano","5 niguiris tentáculos de lula","5 uramakis philadelphia","5 uramakis guacamole","5 uramakis pimenta biquinho","5 uramakis alho-poró crispy","5 uramakis couve crispy","5 jyos gorgonzola com pera ao mel","5 jyos camarão","5 jyos tangerine","5 jyos nozes ao mel","5 jyos salmão cream cheese","10 hot rolls philadelphia"]},{"c":"combinados","n":"Combinado 120 peças","p":689.0,"img":"p/12.jpg","comp":["18 sashimis salmão","6 sashimis salmão à pantaneira","6 sashimis tentáculos de lula","6 sashimis tilápia com limão","6 niguiris salmão","6 niguiris salmão siciliano","6 hossomakis salmão","6 uramakis philadelphia","6 uramakis geleia de pimenta","6 uramakis chutney","6 uramakis couve crispy","6 kani shake","6 jyos camarão thai","6 jyos geleia de damasco com amêndoas","6 jyos gengibre ao mel","6 jyos salmão cream cheese","12 hot rolls philadelphia"]},{"c":"combinados","n":"Combinado 160 peças","p":946.0,"img":"p/13.jpg","comp":["24 sashimis salmão","16 sashimis tilápia com limão","8 niguiris salmão maçaricados","8 niguiris limão","8 uramakis philadelphia","8 uramakis shimeji","8 uramakis alho-poró crispy","8 uramakis geleia de damasco com amêndoas","8 uramakis guacamole","8 jyos gengibre ao mel","8 jyos camarão","8 jyos tangerine","8 jyos gorgonzola com pera ao mel","8 jyos salmão siciliano","8 jyos pimenta biquinho","16 hot rolls philadelphia"]},{"c":"combinados","n":"Combinado Personalizado","p":14.5,"img":"p/14.jpg","d":"Seu combinado, do seu jeito! Escolha seus sabores preferidos e monte um combinado com a sua cara.","m":"mínimo 20 peças","from":1},{"c":"sashimis","n":"Carpaccio Salmão","p":72.0,"img":"p/15.jpg","d":"Fatia fina de salmão coberta com azeite e raspas de limão siciliano.","m":"10 unidades"},{"c":"sashimis","n":"Carpaccio Salmão Trufado","p":80.0,"img":"p/16.jpg","d":"Fatia fina de salmão coberta com azeite trufado e raspas de limão siciliano.","m":"10 unidades"},{"c":"sashimis","n":"Sashimi Salmão","p":61.0,"img":"p/17.jpg","d":"","m":"10 unidades"},{"c":"sashimis","n":"Sashimi Salmão à Pantaneira","p":70.0,"img":"p/18.jpg","d":"Sashimi de salmão coberto com cebola roxa marinada no molho cítrico.","m":"10 unidades"},{"c":"sashimis","n":"Sashimi Salmão com Geleia de Maracujá","p":70.0,"img":"p/19.jpg","d":"Sashimi de salmão coberto com geleia de maracujá.","m":"10 unidades"},{"c":"sashimis","n":"Sashimi Salmão Maçaricado","p":70.0,"img":"p/20.jpg","d":"","m":"10 unidades"},{"c":"sashimis","n":"Sashimi Tentáculo de Lula","p":55.0,"img":"p/21.jpg","d":"","m":"10 unidades"},{"c":"sashimis","n":"Sashimi Tilápia","p":55.0,"img":"p/22.jpg","d":"Com limão.","m":"10 unidades"},{"c":"sushis","n":"Hossomaki Kani","p":26.0,"img":"p/23.jpg","d":"","m":"8 unidades"},{"c":"sushis","n":"Hossomaki Pepino","p":21.0,"img":"p/24.jpg","d":"","m":"8 unidades"},{"c":"sushis","n":"Hossomaki Salmão","p":29.0,"img":"p/25.jpg","d":"","m":"8 unidades"},{"c":"sushis","n":"Jyo Alho-Poró","p":42.0,"img":"p/26.jpg","d":"Jyo coberto com cream cheese, alho-poró crispy e um toque de pimenta.","m":"6 unidades"},{"c":"sushis","n":"Jyo Brie Brûlée com Figo","p":55.0,"img":"p/27.jpg","d":"Jyo coberto com cream cheese e queijo brie, maçaricado e finalizado com uma fatia de figo.","m":"6 unidades"},{"c":"sushis","n":"Jyo Camarão","p":55.0,"img":"p/28.jpg","d":"Jyo coberto com cream cheese e camarão empanado.","m":"6 unidades"},{"c":"sushis","n":"Jyo Camarão com Abacaxi Caramelizado","p":55.0,"img":"p/29.jpg","d":"Jyo coberto com cream cheese, camarão e abacaxi caramelizado.","m":"6 unidades"},{"c":"sushis","n":"Jyo Camarão Thai","p":55.0,"img":"p/30.jpg","d":"Jyo coberto com cream cheese, camarão, geleia de maracujá, geleia de pimenta e batata doce crispy.","m":"6 unidades"},{"c":"sushis","n":"Jyo Chutney","p":42.0,"img":"p/31.jpg","d":"Jyo coberto com cream cheese, chutney de cebola roxa e batata doce crispy.","m":"6 unidades"},{"c":"sushis","n":"Jyo Couve Crispy","p":42.0,"img":"p/32.jpg","d":"Jyo coberto com cream cheese e couve crispy.","m":"6 unidades"},{"c":"sushis","n":"Jyo Damasco e Amêndoas","p":42.0,"img":"p/33.jpg","d":"Jyo coberto com cream cheese, geleia de damasco e amêndoa.","m":"6 unidades"},{"c":"sushis","n":"Jyo Doritos","p":42.0,"img":"p/34.jpg","d":"Jyo coberto com cream cheese e doritos.","m":"6 unidades"},{"c":"sushis","n":"Jyo Geleia de Maracujá","p":42.0,"img":"p/35.jpg","d":"Jyo coberto com cream cheese e geleia de maracujá.","m":"6 unidades"},{"c":"sushis","n":"Jyo Geleia de Pimenta","p":42.0,"img":"p/36.jpg","d":"Jyo coberto com cream cheese e geleia de pimenta.","m":"6 unidades"},{"c":"sushis","n":"Jyo Gengibre ao Mel","p":42.0,"img":"p/37.jpg","d":"Jyo coberto com cream cheese e gengibre ao mel.","m":"6 unidades"},{"c":"sushis","n":"Jyo Gengibre ao Mel Maçaricado","p":44.0,"img":"p/38.jpg","d":"Jyo coberto com cream cheese, maçaricado e finalizado com gengibre ao mel.","m":"6 unidades"},{"c":"sushis","n":"Jyo Gorgonzola com Nozes ao Mel","p":50.0,"img":"p/39.jpg","d":"Jyo coberto com cream cheese, gorgonzola, nozes e mel.","m":"6 unidades"},{"c":"sushis","n":"Jyo Gorgonzola com Pera","p":50.0,"img":"p/40.jpg","d":"Jyo coberto com cream cheese e gorgonzola, maçaricado e finalizado com pera ao mel.","m":"6 unidades"},{"c":"sushis","n":"Jyo Manga com Maracujá e Hortelã","p":44.0,"img":"p/41.jpg","d":"Jyo coberto com cream cheese, manga, geleia de maracujá e hortelã.","m":"6 unidades"},{"c":"sushis","n":"Jyo Maracujá Maçaricado","p":44.0,"img":"p/42.jpg","d":"Jyo coberto com cream cheese, maçaricado e finalizado com geleia de maracujá.","m":"6 unidades"},{"c":"sushis","n":"Jyo Nozes ao Mel","p":42.0,"img":"p/43.jpg","d":"Jyo coberto com cream cheese, nozes e mel.","m":"6 unidades"},{"c":"sushis","n":"Jyo Pepino com Salmão","p":40.0,"img":"p/44.jpg","d":"Envolto com uma fatia de pepino, coberto com salmão e finalizado com cebolinha.","m":"6 unidades"},{"c":"sushis","n":"Jyo Pimenta Biquinho","p":42.0,"img":"p/45.jpg","d":"Jyo coberto com cream cheese e geleia de pimenta biquinho.","m":"6 unidades"},{"c":"sushis","n":"Jyo Pimenta Maçaricado","p":44.0,"img":"p/46.jpg","d":"Jyo coberto com cream cheese, maçaricado e finalizado com geleia de pimenta.","m":"6 unidades"},{"c":"sushis","n":"Jyo Presunto de Parma com Melão","p":55.0,"img":"p/47.jpg","d":"Jyo coberto com cream cheese, presunto de parma, melão e finalizado com uma fina fatia de limão.","m":"6 unidades"},{"c":"sushis","n":"Jyo Salmão","p":44.0,"img":"p/48.jpg","d":"Jyo coberto com salmão e finalizado com cebolinha.","m":"6 unidades"},{"c":"sushis","n":"Jyo Salmão com Lichia","p":47.0,"img":"p/49.jpg","d":"Jyo coberto com salmão, lichia e gergelim moído.","m":"6 unidades"},{"c":"sushis","n":"Jyo Salmão com Ovas","p":55.0,"img":"p/50.jpg","d":"Jyo coberto com salmão e ovas de tobiko.","m":"6 unidades"},{"c":"sushis","n":"Jyo Salmão Cream Cheese","p":44.0,"img":"p/51.jpg","d":"Jyo coberto com salmão e cream cheese, finalizado com cebolinha.","m":"6 unidades"},{"c":"sushis","n":"Jyo Salmão Siciliano","p":47.0,"img":"p/52.jpg","d":"Jyo coberto com salmão e raspas de limão siciliano.","m":"6 unidades"},{"c":"sushis","n":"Jyo Shimeji","p":42.0,"img":"p/53.jpg","d":"Jyo coberto com cream cheese e shimeji.","m":"6 unidades"},{"c":"sushis","n":"Jyo Tangerine","p":42.0,"img":"p/54.jpg","d":"Jyo coberto com cream cheese, geleia de tangerina e pimenta rosa.","m":"6 unidades"},{"c":"sushis","n":"Niguiri Maçaricado Alho Negro Trufado","p":55.0,"img":"p/55.jpg","d":"Niguiri de salmão maçaricado com alho negro e azeite trufado.","m":"6 unidades"},{"c":"sushis","n":"Niguiri Salmão","p":37.0,"img":"p/56.jpg","d":"","m":"6 unidades"},{"c":"sushis","n":"Niguiri Salmão à Pantaneira","p":40.0,"img":"p/57.jpg","d":"Niguiri de salmão coberto com cebola roxa marinada no molho cítrico.","m":"6 unidades"},{"c":"sushis","n":"Niguiri Salmão com Limão","p":40.0,"img":"p/58.jpg","d":"Niguiri de salmão coberto com uma fina fatia de limão.","m":"6 unidades"},{"c":"sushis","n":"Niguiri Salmão com Ovas","p":50.0,"img":"p/59.jpg","d":"Niguiri de salmão coberto com ovas de tobiko.","m":"6 unidades"},{"c":"sushis","n":"Niguiri Salmão Maçaricado","p":40.0,"img":"p/60.jpg","d":"","m":"6 unidades"},{"c":"sushis","n":"Niguiri Salmão Siciliano","p":40.0,"img":"p/61.jpg","d":"Niguiri de salmão coberto com raspas de limão siciliano.","m":"6 unidades"},{"c":"sushis","n":"Niguiri Tentáculo de Lula","p":42.0,"img":"p/62.jpg","d":"Niguiri de tentáculo de lula com fina fatia de alga e limão.","m":"6 unidades"},{"c":"sushis","n":"Niguiri Tilápia","p":37.0,"img":"p/63.jpg","d":"Niguiri de tilápia com uma fina fatia de limão.","m":"6 unidades"},{"c":"sushis","n":"Uramaki Alho-Poró","p":44.0,"img":"p/64.jpg","d":"Uramaki coberto com cream cheese, alho-poró crispy e um toque de pimenta.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Avocado","p":42.0,"img":"p/65.jpg","d":"Uramaki recheado com salmão e avocado.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Bacalhau","p":44.0,"img":"p/66.jpg","d":"Uramaki coberto com cream cheese, bacalhau e mix de pimentas.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Califórnia","p":31.0,"img":"p/67.jpg","d":"Uramaki recheado com kani, pepino, manga e cream cheese.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Camarão Tonkatsu","p":55.0,"img":"p/68.jpg","d":"Uramaki coberto com cream cheese, molho tonkatsu e camarão empanado.","m":"6 unidades"},{"c":"sushis","n":"Uramaki Chutney","p":44.0,"img":"p/69.jpg","d":"Uramaki coberto com cream cheese, chutney de cebola e batata doce crispy.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Couve Crispy","p":42.0,"img":"p/70.jpg","d":"Uramaki coberto com cream cheese e couve crispy.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Damasco e Amêndoas","p":44.0,"img":"p/71.jpg","d":"Uramaki coberto com cream cheese, geleia de damasco e amêndoa.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Doritos","p":44.0,"img":"p/72.jpg","d":"Uramaki coberto com cream cheese e doritos.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Ebiten","p":55.0,"img":"p/73.jpg","d":"Uramaki recheado com camarão empanado e avocado, envolto com salmão.","m":"10 unidades"},{"c":"sushis","n":"Uramaki Geleia de Maracujá","p":42.0,"img":"p/74.jpg","d":"Uramaki coberto com cream cheese e geleia de maracujá.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Geleia de Pimenta","p":42.0,"img":"p/75.jpg","d":"Uramaki coberto com cream cheese e geleia de pimenta.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Gengibre ao Mel","p":44.0,"img":"p/76.jpg","d":"Uramaki coberto com cream cheese e gengibre ao mel.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Guacamole","p":44.0,"img":"p/77.jpg","d":"Uramaki coberto com cream cheese, avocado e um toque de pimenta.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Lula Lemon","p":44.0,"img":"p/78.jpg","d":"Uramaki coberto com cream cheese, tentáculo de lula e fina fatia de limão.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Philadelphia","p":42.0,"img":"p/79.jpg","d":"Uramaki recheado com salmão e cream cheese.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Pimenta Biquinho","p":42.0,"img":"p/80.jpg","d":"Uramaki coberto com cream cheese e geleia de pimenta biquinho.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Salmão","p":42.0,"img":"p/81.jpg","d":"Uramaki recheado com salmão.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Salmão Grelhado","p":42.0,"img":"p/82.jpg","d":"Uramaki recheado com salmão grelhado e cream cheese.","m":"8 unidades"},{"c":"sushis","n":"Uramaki Shimeji","p":44.0,"img":"p/83.jpg","d":"Uramaki coberto com cream cheese e shimeji.","m":"8 unidades"},{"c":"temakis","n":"Temaki Califórnia","p":36.0,"img":"p/84.jpg","d":"Temaki de arroz, manga, kani, pepino e cream cheese, finalizado com molho tare e gergelim."},{"c":"temakis","n":"Temaki Camarão","p":55.0,"img":"p/85.jpg","d":"Temaki de arroz, camarão e cream cheese, finalizado com cebolinha."},{"c":"temakis","n":"Temaki Frito Camarão","p":61.0,"img":"p/86.jpg","d":"Temaki de camarão empanado, frito e cortado ao meio. Finalizado com cream cheese, camarões empanados, molho tare, cebolinha e gergelim."},{"c":"temakis","n":"Temaki Frito Philadelphia","p":55.0,"img":"p/87.jpg","d":"Temaki philadelphia empanado, frito e cortado ao meio. Finalizado com cream cheese, molho tare e cebolinha."},{"c":"temakis","n":"Temaki Frito Shimeji","p":55.0,"img":"p/88.jpg","d":"Temaki de shimeji empanado, frito e cortado ao meio. Finalizado com cream cheese, shimeji e cebolinha."},{"c":"temakis","n":"Temaki Kani","p":36.0,"img":"p/89.jpg","d":"Temaki de arroz, kani e cream cheese, finalizado com molho tare, cebolinha e gergelim."},{"c":"temakis","n":"Temaki Philadelphia","p":47.0,"img":"p/90.jpg","d":"Temaki de arroz, salmão e cream cheese, finalizado com cebolinha."},{"c":"temakis","n":"Temaki Salmão e Camarão","p":55.0,"img":"p/91.jpg","d":"Temaki de arroz, camarão empanado, salmão e cream cheese, finalizado com cebolinha."},{"c":"temakis","n":"Temaki Salmão e Shimeji","p":44.0,"img":"p/92.jpg","d":"Temaki de arroz, shimeji, salmão e cream cheese, finalizado com cebolinha."},{"c":"temakis","n":"Temaki Salmão em Cubos","p":55.0,"img":"p/93.jpg","d":"Temaki de arroz e salmão cortado em cubos, finalizado com cebolinha."},{"c":"temakis","n":"Temaki Salmão Grelhado","p":50.0,"img":"p/94.jpg","d":"Temaki de arroz, salmão cortado em cubos grelhado e cream cheese, finalizado com molho tare, cebolinha e gergelim."},{"c":"temakis","n":"Temaki Salmão Spice","p":55.0,"img":"p/95.jpg","d":"Temaki de arroz e salmão, finalizado com pimenta dedo de moça e cebolinha."},{"c":"temakis","n":"Temaki Shimeji","p":42.0,"img":"p/96.jpg","d":"Temaki de arroz, shimeji e cream cheese, finalizado com cebolinha."},{"c":"porcoes","n":"Ceviche de Salmão","p":99.0,"img":"p/97.jpg","d":"Ceviche de salmão cortado em cubos, pimentão amarelo, pimenta dedo de moça, manga, cebola roxa, com toque de limão e pimenta. Finalizado com cebolinha. Acompanha chips de batata doce.","m":"600 g"},{"c":"porcoes","n":"Ceviche de Tilápia","p":77.0,"img":"p/98.jpg","d":"Ceviche de tilápia cortada em cubos, pimentão amarelo, pimenta dedo de moça, manga, cebola roxa, com toque de limão e pimenta. Finalizado com cebolinha. Acompanha chips de batata doce.","m":"600 g"},{"c":"porcoes","n":"Guioza Suína","p":33.0,"img":"p/99.jpg","d":"Porção de guioza suína frita, finalizada com cebolinha.","m":"6 unidades"},{"c":"porcoes","n":"Hot Roll Couve Crispy","p":42.0,"img":"p/100.jpg","d":"Hot roll de salmão finalizado com cream cheese e couve crispy.","m":"8 unidades"},{"c":"porcoes","n":"Hot Roll Philadelphia","p":40.0,"img":"p/101.jpg","d":"Hot roll de salmão, finalizado com cream cheese, cebolinha e molho tare.","m":"8 unidades"},{"c":"porcoes","n":"Hot Roll Salmão e Shimeji","p":44.0,"img":"p/102.jpg","d":"Hot roll de salmão, finalizado com cream cheese, shimeji e cebolinha.","m":"8 unidades"},{"c":"porcoes","n":"Mini Harumaki de Queijo","p":44.0,"img":"p/103.jpg","d":"Porção de mini harumaki de queijo frito, finalizada com cebolinha.","m":"15 unidades"},{"c":"porcoes","n":"Shimeji e Shitake","p":75.0,"img":"p/104.jpg","d":"Porção de shimeji e shitake preparada na manteiga, finalizada com cebolinha.","m":"400 g"},{"c":"porcoes","n":"Shimeji na Manteiga","p":61.0,"img":"p/105.jpg","d":"Porção de shimeji preparada na manteiga, finalizada com cebolinha.","m":"400 g"},{"c":"porcoes","n":"Sunomono","p":22.0,"img":"p/106.jpg","d":"Porção de sunomono, finalizada com gergelim.","m":"200 g"},{"c":"porcoes","n":"Sunomono Salmão e Lichia","p":36.0,"img":"p/107.jpg","d":"Porção de sunomono com salmão cortado em cubos e lichia, finalizada com gergelim.","m":"200 g"},{"c":"porcoes","n":"Tartar de Salmão","p":105.0,"img":"p/108.jpg","d":"Tartar de salmão com avocado, cebola roxa, geleia de pimenta e azeite trufado. Finalizado com cebolinha. Acompanha chips de batata doce e alga nori crocante.","m":"350 g"},{"c":"lowcarb","n":"Jyo Salmão e Camarão Low Carb","p":55.0,"img":"p/109.jpg","d":"Jyo de salmão recheado com cream cheese, maçaricado e coberto com camarão e alho-poró crispy.","m":"6 unidades"},{"c":"lowcarb","n":"Jyo Salmão Spice Low Carb","p":55.0,"img":"p/110.jpg","d":"Jyo de salmão recheado com cream cheese, coberto com salmão, finalizado com cebolinha e pimenta dedo de moça.","m":"6 unidades"},{"c":"lowcarb","n":"Kani Shake","p":42.0,"img":"p/111.jpg","d":"Kani recheado com cream cheese e salmão, finalizado com cebolinha.","m":"6 unidades"},{"c":"lowcarb","n":"Temaki Camarão Low Carb","p":61.0,"img":"p/112.jpg","d":"Temaki de camarão.","m":"300 g"},{"c":"lowcarb","n":"Temaki Philadelphia Low Carb","p":55.0,"img":"p/113.jpg","d":"Temaki de salmão com cream cheese, finalizado com cebolinha."},{"c":"lowcarb","n":"Temaki Salmão e Camarão Low Carb","p":58.0,"img":"p/114.jpg","d":"Temaki de camarão, salmão e cream cheese, finalizado com cebolinha."},{"c":"lowcarb","n":"Temaki Salmão e Shimeji Low Carb","p":55.0,"img":"p/115.jpg","d":"Temaki de shimeji com salmão e cream cheese, finalizado com cebolinha."},{"c":"lowcarb","n":"Temaki Salmão em Cubos Low Carb","p":58.0,"img":"p/116.jpg","d":"Temaki de salmão cortado em cubos, finalizado com cebolinha."},{"c":"lowcarb","n":"Temaki Salmão Spice Low Carb","p":58.0,"img":"p/117.jpg","d":"Temaki de salmão, finalizado com pimenta dedo de moça e cebolinha."},{"c":"veganos","n":"Hossomaki Pepino Vegano","p":21.0,"img":"p/118.jpg","d":"","m":"8 unidades"},{"c":"veganos","n":"Hot Roll Shimeji Vegano","p":40.0,"img":"p/119.jpg","d":"Hot roll de shimeji, coberto com shimeji e finalizado com cebolinha."},{"c":"veganos","n":"Jyo Pepino e Shimeji Vegano","p":42.0,"img":"p/120.jpg","d":"Envolto com uma fatia de pepino, coberto com shimeji vegano e finalizado com cebolinha.","m":"6 unidades"},{"c":"veganos","n":"Shimeji Vegano","p":61.0,"img":"p/121.jpg","d":"Porção de shimeji vegana, finalizada com cebolinha.","m":"400 g"},{"c":"veganos","n":"Temaki Califórnia Vegano","p":36.0,"img":"p/122.jpg","d":"Temaki de arroz, manga e pepino, finalizado com molho tare e gergelim."},{"c":"veganos","n":"Temaki Shimeji Vegano","p":42.0,"img":"p/123.jpg","d":"Temaki de arroz e shimeji vegano, finalizado com cebolinha."},{"c":"veganos","n":"Uramaki Califórnia Vegano","p":31.0,"img":"p/124.jpg","d":"Uramaki recheado com manga e pepino.","m":"8 unidades"}]};
+const WA = '5516996284652';
+const CORT = ['Shoyu','Shoyu light','Molho tare','Wasabi','Gengibre','Hashis','Adaptador'];
+const KEY = 'gohan-carrinho-v1';
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const brl = v => v.toLocaleString('pt-BR', {style:'currency', currency:'BRL'});
+const items = DATA.items.map((it, i) => ({...it, i}));
+let cart = {};
+let form = {};
+try { const s = JSON.parse(localStorage.getItem(KEY) || '{}'); cart = s.cart || {}; form = s.form || {}; } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify({cart, form})); } catch (e) {} };
+
+const persLink = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Olá! Quero montar um Combinado Personalizado (mínimo 20 peças). Pode me ajudar?');
+
+function ctrl(it) {
+  if (it.from) return `<a class="add" style="display:inline-flex;align-items:center;text-decoration:none" href="${persLink}">Montar pelo WhatsApp</a>`;
+  const q = cart[it.i] || 0;
+  return q ? `<div class="step"><button type="button" data-dec="${it.i}" aria-label="Remover um ${esc(it.n)}">−</button><span>${q}</span><button type="button" data-inc="${it.i}" aria-label="Adicionar mais um ${esc(it.n)}">+</button></div>`
+           : `<button class="add" type="button" data-inc="${it.i}" aria-label="Adicionar ${esc(it.n)}">Adicionar</button>`;
+}
+function card(it) {
+  const pr = it.from ? `<span class="pr"><small>a partir de </small>${brl(it.p)}</span>` : `<span class="pr">${brl(it.p)}</span>`;
+  if (it.comp) {
+    const pcs = it.comp.reduce((a, c) => a + (parseInt(c) || 0), 0);
+    return `<article class="card combo" id="p${it.i}"><img loading="lazy" src="${it.img}" alt="${esc(it.n)}"><div class="tx"><h3>${esc(it.n)}</h3><div class="m">${pcs} peças</div><ul>${it.comp.map(c => `<li>${esc(c)}</li>`).join('')}</ul><div class="ft">${pr}<span data-c="${it.i}">${ctrl(it)}</span></div></div></article>`;
+  }
+  return `<article class="card" id="p${it.i}"><img loading="lazy" src="${it.img}" alt="${esc(it.n)}"><div class="tx"><h3>${esc(it.n)}</h3>${it.d ? `<p class="d">${esc(it.d)}</p>` : ''}${it.m ? `<div class="m">${esc(it.m)}</div>` : ''}<div class="ft">${pr}<span data-c="${it.i}">${ctrl(it)}</span></div></div></article>`;
+}
+const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+function render() {
+  const q = norm($('#q').value.trim());
+  const match = it => !q || norm(it.n + ' ' + (it.d || '') + ' ' + (it.comp || []).join(' ')).includes(q);
+  let html = '';
+  for (const c of DATA.cats) {
+    const list = items.filter(it => it.c === c.id && match(it));
+    if (!list.length) continue;
+    html += `<section class="sec" id="${c.id}"><div class="sh"><h2>${esc(c.t)}</h2><span class="k">${esc(c.k)}</span><p>${esc(c.tag)}</p></div><div class="grid">${list.map(card).join('')}</div></section>`;
+  }
+  if (!html) html = `<p class="empty">Nenhum prato encontrado para “${esc($('#q').value)}”.</p>`;
+  html += `<div class="more"><div><b>Horário</b>17h30 às 22h</div><div><b>Atendimento</b>Delivery e retirada</div><div><b>Pagamento</b>Dinheiro, crédito, débito e PIX</div><div><b>Endereço</b><a href="https://www.google.com/maps/search/?api=1&query=Rua+Jo%C3%A3o+Penteado%2C+1603+Ribeir%C3%A3o+Preto+SP">Rua João Penteado, 1603 · Ribeirão Preto</a></div><div><b>Telefone</b>(16) 99628-4652</div></div>`;
+  $('#menu').innerHTML = html;
+  observe();
+}
+$('#chips').innerHTML = DATA.cats.map(c => `<a href="#${c.id}" data-chip="${c.id}">${esc(c.t)}</a>`).join('');
+
+function setQty(i, q) {
+  if (q <= 0) delete cart[i]; else cart[i] = q;
+  save();
+  document.querySelectorAll(`[data-c="${i}"]`).forEach(el => el.innerHTML = ctrl(items[i]));
+  update();
+}
+document.addEventListener('click', e => {
+  const inc = e.target.closest('[data-inc]'), dec = e.target.closest('[data-dec]');
+  if (inc) setQty(+inc.dataset.inc, (cart[inc.dataset.inc] || 0) + 1);
+  if (dec) setQty(+dec.dataset.dec, (cart[dec.dataset.dec] || 0) - 1);
+  if (e.target.closest('[data-close]')) closeCart();
+});
+
+function lines() {
+  return Object.entries(cart).map(([i, q]) => ({it: items[i], q})).filter(l => l.it);
+}
+function totals() {
+  const ls = lines();
+  return {ls, n: ls.reduce((a, l) => a + l.q, 0), sub: ls.reduce((a, l) => a + l.q * l.it.p, 0)};
+}
+function update() {
+  const {ls, n, sub} = totals();
+  $('#cartbar').hidden = !n;
+  $('#cbN').textContent = n;
+  $('#cbT').textContent = brl(sub);
+  $('#sub').textContent = brl(sub);
+  $('#tot').textContent = brl(sub);
+  $('#lines').innerHTML = ls.length ? ls.map(({it, q}) => `<div class="line"><img src="${it.img}" alt=""><div class="nm">${esc(it.n)}<small>${q} × ${brl(it.p)} = ${brl(q * it.p)}</small></div><span data-c="${it.i}">${ctrl(it)}</span></div>`).join('')
+                                     : '<p class="empty">Seu carrinho está vazio.</p>';
+  if (!n && $('#sheet').classList.contains('open')) closeCart();
+  buildLink();
+}
+
+// formulário
+const fields = ['rua','num','bairro','comp','ref','troco','nome','obs'];
+$('#cort').innerHTML = CORT.map(c => `<label><input type="checkbox" value="${c}">${c}</label>`).join('');
+function restore() {
+  fields.forEach(f => { if (form[f]) $('#' + f).value = form[f]; });
+  if (form.mode) document.querySelector(`input[name=mode][value="${form.mode}"]`).checked = true;
+  if (form.pay) { const r = document.querySelector(`input[name=pay][value="${form.pay}"]`); if (r) r.checked = true; }
+  (form.cort || []).forEach(c => { const b = document.querySelector(`#cort input[value="${c}"]`); if (b) b.checked = true; });
+}
+function readForm() {
+  fields.forEach(f => form[f] = $('#' + f).value.trim());
+  form.mode = document.querySelector('input[name=mode]:checked').value;
+  form.pay = document.querySelector('input[name=pay]:checked').value;
+  form.cort = [...document.querySelectorAll('#cort input:checked')].map(b => b.value);
+  $('#addr').hidden = form.mode !== 'Entrega';
+  $('#trocoBox').hidden = form.pay !== 'Dinheiro';
+  $('#feeNote').hidden = form.mode !== 'Entrega';
+  save();
+}
+function missing() {
+  const m = [];
+  if (!totals().n) m.push('adicione pelo menos um prato');
+  if (!form.nome) m.push('seu nome');
+  if (form.mode === 'Entrega') { if (!form.rua) m.push('a rua'); if (!form.num) m.push('o número'); if (!form.bairro) m.push('o bairro'); }
+  return m;
+}
+function message() {
+  const {ls, sub} = totals();
+  const L = ['*Novo pedido · Fusion Gohan Experience*', ''];
+  ls.forEach(({it, q}) => L.push(`${q}x ${it.n} — ${brl(q * it.p)}`));
+  L.push('', `*Subtotal: ${brl(sub)}*`);
+  if (form.mode === 'Entrega') L.push('(+ taxa de entrega a confirmar)');
+  L.push('', `*${form.mode === 'Entrega' ? 'Entrega' : 'Retirada no balcão'}*`);
+  if (form.mode === 'Entrega') {
+    L.push(`${form.rua}, ${form.num}${form.comp ? ' — ' + form.comp : ''}`, `Bairro: ${form.bairro}`);
+    if (form.ref) L.push(`Referência: ${form.ref}`);
+  }
+  let pay = `*Pagamento:* ${form.pay}`;
+  if (form.pay === 'Dinheiro' && form.troco) pay += ` (troco para R$ ${form.troco})`;
+  L.push('', pay);
+  if (form.cort.length) L.push(`*Cortesias:* ${form.cort.join(', ')}`);
+  L.push(`*Nome:* ${form.nome}`);
+  if (form.obs) L.push(`*Observações:* ${form.obs}`);
+  return L.join('\n');
+}
+function buildLink() {
+  const m = missing(), go = $('#go');
+  go.classList.toggle('off', m.length > 0);
+  go.href = m.length ? '#' : 'https://wa.me/' + WA + '?text=' + encodeURIComponent(message());
+  if (!m.length) $('#err').classList.remove('show');
+}
+$('#form').addEventListener('input', () => { readForm(); buildLink(); });
+$('#form').addEventListener('change', () => { readForm(); buildLink(); });
+$('#form').addEventListener('submit', e => e.preventDefault());
+$('#go').addEventListener('click', e => {
+  const m = missing();
+  if (m.length) {
+    e.preventDefault();
+    const err = $('#err');
+    err.textContent = 'Falta preencher: ' + m.join(', ') + '.';
+    err.classList.add('show');
+  }
+});
+$('#clear').addEventListener('click', () => { cart = {}; save(); render(); update(); });
+
+// carrinho aberto/fechado
+let lastFocus = null;
+function openCart() { lastFocus = document.activeElement; $('#sheet').classList.add('open'); document.body.style.overflow = 'hidden'; $('.x').focus(); }
+function closeCart() { $('#sheet').classList.remove('open'); document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
+$('#openCart').addEventListener('click', openCart);
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('#sheet').classList.contains('open')) closeCart(); });
+
+// categoria ativa
+let io = null;
+function observe() {
+  if (io) io.disconnect();
+  io = new IntersectionObserver(es => {
+    es.forEach(en => {
+      if (!en.isIntersecting) return;
+      document.querySelectorAll('[data-chip]').forEach(a => a.classList.toggle('on', a.dataset.chip === en.target.id));
+      const on = document.querySelector('[data-chip].on'); if (on) on.scrollIntoView({block: 'nearest', inline: 'center'});
+    });
+  }, {rootMargin: '-130px 0px -65% 0px'});
+  document.querySelectorAll('.sec').forEach(s => io.observe(s));
+}
+$('#q').addEventListener('input', render);
+
+function focusHash() {
+  const h = location.hash.slice(1);
+  if (!/^p\d+$/.test(h)) return;
+  if ($('#q').value) { $('#q').value = ''; render(); }
+  const el = document.getElementById(h);
+  if (!el) return;
+  document.querySelectorAll('.card.hl').forEach(c => c.classList.remove('hl'));
+  el.classList.add('hl');
+  el.scrollIntoView({block: 'center'});
+  const t = $('#toast'); t.textContent = 'Toque em Adicionar para colocar no carrinho'; t.hidden = false;
+  clearTimeout(focusHash.tm); focusHash.tm = setTimeout(() => { t.hidden = true; el.classList.remove('hl'); }, 4500);
+}
+window.addEventListener('hashchange', focusHash);
+restore(); readForm(); render(); update();
+setTimeout(focusHash, 60);
+}
+</script>
+</body>
+</html>
