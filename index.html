@@ -87,7 +87,9 @@ main{padding-bottom:120px}
 .card h3{font-size:21px;font-weight:600}
 .card .d{font-size:14px;color:var(--mut);margin:4px 0 0;line-height:1.45}
 .card .m{font-size:13px;color:var(--mut2);margin-top:2px}
-.card .ft{margin-top:auto;padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.card .ft{margin-top:auto;padding-top:10px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 10px}
+button,a,.add,.step button,.chips a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.add.wa{display:inline-flex;align-items:center;text-decoration:none;font-size:14px;padding:0 14px}
 .pr{font:600 22px "Cormorant Garamond",serif;color:var(--ac2);white-space:nowrap}
 .pr small{font:400 12px Jost,sans-serif;color:var(--mut)}
 .add{height:44px;min-width:44px;padding:0 16px;border-radius:22px;border:1px solid var(--ac);background:transparent;color:var(--ac2);font-weight:500;font-size:15px;cursor:pointer}
@@ -230,7 +232,7 @@ const save = () => { try { localStorage.setItem(KEY, JSON.stringify({cart, form}
 const persLink = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Olá! Quero montar um Combinado Personalizado (mínimo 20 peças). Pode me ajudar?');
 
 function ctrl(it) {
-  if (it.from) return `<a class="add" style="display:inline-flex;align-items:center;text-decoration:none" href="${persLink}">Montar pelo WhatsApp</a>`;
+  if (it.from) return `<a class="add wa" href="${persLink}">Montar no WhatsApp</a>`;
   const q = cart[it.i] || 0;
   return q ? `<div class="step"><button type="button" data-dec="${it.i}" aria-label="Remover um ${esc(it.n)}">−</button><span>${q}</span><button type="button" data-inc="${it.i}" aria-label="Adicionar mais um ${esc(it.n)}">+</button></div>`
            : `<button class="add" type="button" data-inc="${it.i}" aria-label="Adicionar ${esc(it.n)}">Adicionar</button>`;
@@ -371,14 +373,36 @@ function observe() {
   if (io) io.disconnect();
   io = new IntersectionObserver(es => {
     es.forEach(en => {
-      if (!en.isIntersecting) return;
+      if (!en.isIntersecting || jumping) return;
       document.querySelectorAll('[data-chip]').forEach(a => a.classList.toggle('on', a.dataset.chip === en.target.id));
-      const on = document.querySelector('[data-chip].on'); if (on) on.scrollIntoView({block: 'nearest', inline: 'center'});
+      centerChip();
     });
   }, {rootMargin: '-130px 0px -65% 0px'});
   document.querySelectorAll('.sec').forEach(s => io.observe(s));
 }
 $('#q').addEventListener('input', render);
+
+// toque nas categorias: rola a página até a seção (sem ser interrompido no iPhone)
+let jumping = false, jumpTm;
+const headerH = () => $('.top').getBoundingClientRect().height;
+function centerChip() {
+  const on = document.querySelector('[data-chip].on'), box = $('#chips');
+  if (on) box.scrollTo({left: on.offsetLeft - (box.clientWidth - on.offsetWidth) / 2, behavior: 'auto'});
+}
+$('#chips').addEventListener('click', e => {
+  const a = e.target.closest('[data-chip]'); if (!a) return;
+  e.preventDefault();
+  if ($('#q').value) { $('#q').value = ''; render(); }
+  const sec = document.getElementById(a.dataset.chip); if (!sec) return;
+  document.querySelectorAll('[data-chip]').forEach(c => c.classList.toggle('on', c === a));
+  centerChip();
+  jumping = true; clearTimeout(jumpTm);
+  const top = sec.getBoundingClientRect().top + window.scrollY - headerH() - 6;
+  window.scrollTo({top, behavior: 'smooth'});
+  jumpTm = setTimeout(() => { jumping = false; }, 1200);
+});
+window.addEventListener('scroll', () => { if (jumping) { clearTimeout(jumpTm); jumpTm = setTimeout(() => { jumping = false; }, 180); } }, {passive: true});
+document.documentElement.style.scrollPaddingTop = (headerH() + 6) + 'px';
 
 function focusHash() {
   const h = location.hash.slice(1);
@@ -388,7 +412,7 @@ function focusHash() {
   if (!el) return;
   document.querySelectorAll('.card.hl').forEach(c => c.classList.remove('hl'));
   el.classList.add('hl');
-  el.scrollIntoView({block: 'center'});
+  window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - Math.max(headerH() + 10, (innerHeight - el.offsetHeight) / 2)});
   const t = $('#toast'); t.textContent = 'Toque em Adicionar para colocar no carrinho'; t.hidden = false;
   clearTimeout(focusHash.tm); focusHash.tm = setTimeout(() => { t.hidden = true; el.classList.remove('hl'); }, 4500);
 }
